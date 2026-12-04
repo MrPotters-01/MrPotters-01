@@ -14,6 +14,6 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ### Активы
-### > GitHub --- github.com/MrPotters-01
-### > Itch.io --- mr-potter-game.itch.io
+### > GitHub --- https://github.com/MrPotters-01
+### > Itch.io --- https://mr-potter-game.itch.io
 ### > Телега --- @MrPottersHub
